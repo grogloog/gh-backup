@@ -1,0 +1,22 @@
+{
+  "name": "gh-backup",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "encrypt": "node scripts/encrypt.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/test.mjs",
+    "e2e": "node scripts/e2e.mjs",
+    "demo": "node scripts/encrypt.mjs --demo && node scripts/build.mjs && node scripts/test.mjs --demo",
+    "serve": "node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "age-encryption": "^0.3.1",
+    "esbuild-wasm": "^0.28.2",
+    "fflate": "^0.8.3"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^24.43.1"
+  }
+}

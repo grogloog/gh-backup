@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Зашифрованный архив</title>
+<!--@CSP@-->
+<style>/*@STYLE@*/</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Зашифрованный архив</h1>
+    <p id="source" class="muted">Загружаю архив…</p>
+  </header>
+
+  <section id="lock">
+    <form id="unlock-form" autocomplete="off">
+      <label for="pass">Парольная фраза</label>
+      <div class="row">
+        <input id="pass" type="password" autocomplete="current-password" spellcheck="false" autocapitalize="off">
+        <button id="unlock" type="submit">Расшифровать</button>
+      </div>
+    </form>
+    <p id="status" role="status"></p>
+    <details id="manual">
+      <summary>Открыть файл архива с диска</summary>
+      <p class="muted">
+        Нужно, если ты запустил сохранённую копию страницы локально:
+        браузер не даёт ей скачивать соседние файлы.
+      </p>
+      <input id="file" type="file" accept=".age,application/octet-stream">
+    </details>
+  </section>
+
+  <section id="browser" hidden>
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="Поиск по именам и содержимому">
+      <span id="count" class="muted"></span>
+      <span class="spacer"></span>
+      <button id="download-all" type="button">Скачать zip</button>
+      <button id="relock" type="button" class="ghost">Закрыть</button>
+    </div>
+    <div class="panes">
+      <ul id="list"></ul>
+      <div id="preview"><p class="muted">Выбери файл слева.</p></div>
+    </div>
+  </section>
+
+  <footer class="muted">
+    Расшифровка целиком происходит в браузере:
+    ни парольная фраза, ни содержимое никуда не отправляются.
+  </footer>
+</main>
+<script>/*@SCRIPT@*/</script>
+</body>
+</html>
